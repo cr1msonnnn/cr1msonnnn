@@ -19,9 +19,9 @@
   ],
   "hidden": [],
   "hero": {
-    "greeting": "Hi, I'm",
+    "greeting": "yo, i'm",
     "name": "Crimson",
-    "subtitle": "Claude's biggest soldier",
+    "subtitle": "claude's biggest soldier",
     "typing": true,
     "avatarShape": "pill",
     "chips": [
@@ -36,7 +36,7 @@
     ]
   },
   "about": {
-    "title": "About me",
+    "title": "about me",
     "items": [
       {
         "icon": "brand:claude",
@@ -53,7 +53,7 @@
     ]
   },
   "stack": {
-    "title": "Tech stack",
+    "title": "shit i do",
     "groups": [
       {
         "title": "Main",
@@ -82,6 +82,10 @@
           {
             "icon": "brand:figma",
             "label": "Figma"
+          },
+          {
+            "icon": "brand:claude",
+            "label": "Claude"
           }
         ]
       }
@@ -95,7 +99,7 @@
     "fork": "Fork"
   },
   "stats": {
-    "title": "GitHub activity",
+    "title": "my activity",
     "stars": "Stars earned",
     "contributions": "Contributions this year",
     "repos": "Public repos",
@@ -106,7 +110,7 @@
     "showLanguages": true
   },
   "streak": {
-    "title": "Streak",
+    "title": "my streak",
     "current": "Current streak",
     "longest": "Longest this year",
     "days": "days"
