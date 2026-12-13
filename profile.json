@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "cr1msonnnn",
-  "seed": "#4FD2A0",
+  "seed": "#9E6B53",
   "seedFromAvatar": true,
   "scheme": "tonalSpot",
   "motion": true,
@@ -17,7 +17,9 @@
     "wave",
     "buttons"
   ],
-  "hidden": [],
+  "hidden": [
+    "socials"
+  ],
   "hero": {
     "greeting": "yo, i'm",
     "name": "Crimson",
@@ -86,6 +88,10 @@
           {
             "icon": "brand:claude",
             "label": "Claude"
+          },
+          {
+            "icon": "brand:codecrafters",
+            "label": "Codex"
           }
         ]
       }
@@ -116,20 +122,7 @@
     "days": "days"
   },
   "socials": {
-    "items": [
-      {
-        "icon": "brand:telegram",
-        "url": "https://t.me/"
-      },
-      {
-        "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
-      }
-    ],
+    "items": [],
     "variant": "chip",
     "fill": "tonal",
     "card": true
